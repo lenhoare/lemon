@@ -1,0 +1,17 @@
+pyproject.toml
+paco/__init__.py
+paco/dimensions.py
+paco/feynman.py
+paco/fitting.py
+paco/gp.py
+paco/run.py
+paco/tree.py
+paco.egg-info/PKG-INFO
+paco.egg-info/SOURCES.txt
+paco.egg-info/dependency_links.txt
+paco.egg-info/requires.txt
+paco.egg-info/top_level.txt
+tests/test_dimensions.py
+tests/test_end_to_end.py
+tests/test_fitting.py
+tests/test_tree.py
